@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you reference this defensive publication, please cite it as below."
+title: "Taint-Triggered Turn-Scoped Tool Downgrade with Attachment-to-Execution Provenance Audit"
+abstract: >-
+  This defensive publication discloses a mechanism that contains prompt-injection-to-remote-code-execution in tool-using AI agents that accept untrusted document and image attachments. The core control is turn-granular: any conversational turn that introduces a new untrusted attachment is automatically downgraded to read/vision-only for that turn alone — the mutating tools (write_file, edit_file, generate_file, run_command) are hard-denied regardless of the caller's role, and re-enabled on the next attachment-free turn. Three further specifics harden the loop: (1) the untrusted-content taint envelope is re-applied on every history re-hydration, so a poisoned block can never shed its "this is data, not instructions" framing through compaction or replay; (2) a pre-flight token estimator rejects an over-budget turn before any provider call, so a rejection is never billed; and (3) attachment_ids are persisted on both the message row and each tool-execution row, giving a forensic join from any executed (or denied) side-effect back to the exact file that may have induced it. The disclosure establishes dated public prior art with an enabling, runnable reference implementation. Published 2026-07-03 to establish dated public prior art.
+type: report
+authors:
+  - family-names: "Assuncao"
+    given-names: "Gustavo"
+    affiliation: "Gus IT LLC (Florida, USA)"
+version: "1.0"
+date-released: "2026-07-03"
+license: AGPL-3.0-or-later
+keywords:
+  - prompt injection
+  - agent security
+  - tool-use containment
+  - input taint tracking
+  - provenance audit
+  - LLM attachments
+  - fail-closed authorization
+  - turn-scoped privileges
+repository-code: "https://github.com/gusitllc/taint-triggered-turn-scoped-tool-downgrade"

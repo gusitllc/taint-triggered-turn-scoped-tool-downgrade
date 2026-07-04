@@ -1,0 +1,14 @@
+{
+  "name": "taint-triggered-turn-scoped-tool-downgrade",
+  "description": "A minimal, retrofittable injection-to-RCE containment loop for tool-using AI agents that accept untrusted file attachments",
+  "topics": [
+    "prompt-injection",
+    "ai-agent-security",
+    "defensive-publication",
+    "prior-art",
+    "llm-tool-use",
+    "taint-tracking"
+  ],
+  "visibility": "public",
+  "homepage": ""
+}

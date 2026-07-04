@@ -1,0 +1,27 @@
+{
+  "name": "taint-triggered-turn-scoped-tool-downgrade",
+  "version": "1.0.0",
+  "description": "Defensive-publication reference implementation: A minimal, retrofittable injection-to-RCE containment loop for tool-using AI agents that accept untrusted file attachments",
+  "license": "AGPL-3.0-or-later",
+  "private": false,
+  "type": "module",
+  "author": "Gustavo Assuncao, PhD (Gus IT LLC)",
+  "homepage": "https://github.com/gusitllc/taint-triggered-turn-scoped-tool-downgrade",
+  "keywords": [
+    "prompt injection",
+    "agent security",
+    "tool-use containment",
+    "input taint tracking",
+    "provenance audit",
+    "LLM attachments",
+    "fail-closed authorization",
+    "turn-scoped privileges"
+  ],
+  "scripts": {
+    "start": "node src/example.js",
+    "test": "node src/example.js"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
